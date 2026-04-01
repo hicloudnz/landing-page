@@ -1,5 +1,19 @@
 import WaitlistForm from "./waitlist-form";
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Butlr",
+  applicationCategory: "LifestyleApplication",
+  operatingSystem: "Web",
+  audience: {
+    "@type": "Audience",
+    audienceType: "Busy families",
+  },
+  description:
+    "Butlr is an AI-powered family operating system that helps households remember, organize, coordinate, and stay on top of everyday life.",
+};
+
 const painPoints = [
   "Household information lives across chat threads, notes, calendars, inboxes, and paper.",
   "Invisible work falls on one person, while responsibilities stay hard to see and harder to track.",
@@ -85,6 +99,10 @@ const signalList = [
 export default function Home() {
   return (
     <main className="page-shell">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       <div className="page-orb page-orb-left" />
       <div className="page-orb page-orb-right" />
 

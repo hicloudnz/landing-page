@@ -37,7 +37,7 @@ To enable it:
 
 Once you know the final domain:
 
-1. Create [`public/CNAME`](/Users/kunwang/codes/hicloud/landing-page/public) with the bare domain on one line, for example `butlr.com`.
+1. Create `public/CNAME` with the bare domain on one line, for example `butlr.com`.
 2. Commit that file and redeploy.
 3. In GitHub Pages settings, set the same custom domain.
 4. In Cloudflare DNS, point the domain at GitHub Pages:
