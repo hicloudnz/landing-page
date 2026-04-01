@@ -1,0 +1,19 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F6F0E8"/>
+  <circle cx="171" cy="105" r="168" fill="#DCE9DE"/>
+  <circle cx="1028" cy="544" r="197" fill="#F1D9B5"/>
+  <rect x="70" y="70" width="1060" height="490" rx="36" fill="#FFFBF5" stroke="#E3D7C8"/>
+  <rect x="765" y="130" width="285" height="170" rx="28" fill="#365645"/>
+  <rect x="765" y="322" width="285" height="90" rx="24" fill="#E4ECE6"/>
+  <rect x="765" y="430" width="285" height="70" rx="24" fill="#F4E8D9"/>
+  <text x="120" y="210" fill="#365645" font-family="Georgia, serif" font-size="34" letter-spacing="8">BUTLR</text>
+  <text x="120" y="314" fill="#1D251F" font-family="Georgia, serif" font-size="84" font-weight="600">
+    Run your home
+  </text>
+  <text x="120" y="404" fill="#1D251F" font-family="Georgia, serif" font-size="84" font-weight="600">
+    with less chaos.
+  </text>
+  <text x="120" y="475" fill="#58635E" font-family="Arial, sans-serif" font-size="32">
+    AI-powered family memory, tasks, reminders, and coordination.
+  </text>
+</svg>
